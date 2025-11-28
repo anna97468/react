@@ -1,0 +1,16 @@
+
+@import "tailwindcss";
+h1{
+  text-align: center;
+  background-color:rgb(154, 131, 184);
+  text-decoration: wavy;
+}
+
+h2{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  background-color: rgb(173, 144, 197);
+  text-align: center;
+}
+body{
+  background-color:rgb(221, 205, 235);
+}
